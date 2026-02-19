@@ -1,0 +1,53 @@
+### Dimensional Variables (denoted with a prime $'$ )
+- $u' = (u', w')$ – dimensional fluid velocity vector in radial ($r$) and vertical ($z$) components
+- $u_c'$​ – Bulk velocity evaluated at the contact line
+- $c'$ – dimensional velocity of the Arbitrary Lagrangian-Eulerian (ALE) coordinate system
+- $p'$ – dimensional fluid pressure
+- $P'$ – dimensional stress tensor
+- $v^{s1'}, v^{s2'}$ – dimensional velocities of the two-dimensional interface phases at the free surface (1) and solid-liquid interface (2) 
+- $v_{|}^{s_1'}$ – Tangential velocity of the free surface phase at the contact line
+- $v_{|}^{s_2'}$ – Tangential velocity of the solid-liquid surface phase at the contact line
+- $\rho^{s1'}, \rho^{s2'}$ – dimensional surface densities of the interface phases at the free surface (1) and solid-liquid interface (2)
+- $\sigma^{1'}, \sigma^{2'}$ – dimensional surface tension coefficients along the free surface and solid-liquid interface
+-  $\sigma^{g-s}$ – Surface tension between the gas and solid phases
+- $p^{g'}$ – dimensional pressure of the gas acting on the free surface
+- $u^{s'}$ – dimensional velocity of the solid surface
+- $\nabla'$ – dimensional nabla (gradient) operator
+- $\nabla^{s'}$ – dimensional surface nabla operator
+### Physical and Material Constants
+- $\rho$ – bulk fluid density (assumed constant)
+- $\nu$ – kinematic viscosity of the fluid
+- $g$ – modulus of the acceleration of gravity
+- $\hat{g}$ – unit vector pointing in the direction of gravitational acceleration
+- $I$ – identity tensor
+- $\alpha_g, \beta_g, \alpha_s, \beta_s$ – material constants for the interface formation model at the gas-liquid (g) and solid-liquid (s) interfaces
+- $\gamma_g, \gamma_s$ – coefficients relating surface tension to surface density
+- $\rho^s_{(0)}$ – surface density at which surface tension is zero
+- $\rho^{s1,e}, \rho^{s2,e}$ – equilibrium surface densities for boundaries 1 and 2
+- $\tau_g, \tau_s$ – relaxation times for surface density at boundaries 1 and 2
+### Domain and Boundary Notations
+- $\Omega$ – fluid domain
+- $\partial\Omega_1$ – boundary 1: the free surface (liquid-gas interface)
+- $\partial\Omega_2$ – boundary 2: the solid surface (liquid-solid interface)
+- $\partial\Omega_3$ – boundary 3: the axis of symmetry
+- $\partial\Omega_4$ – boundary 4: the separatrix (boundary between sub-domains in split formulation)
+- $n^1, n^2, n^3, n^4$ – unit normals to the respective boundaries pointing into the domain
+- $t^1, t^2, t^4$ – unit tangents to the respective boundaries
+- $m^1, m^2$ – unit vectors tangent to the interface and normal to the contact line
+- $\theta_c$ – contact angle
+- $\theta_{sc}$ – slope of the solid surface
+### Dimensionless Variables and Groups
+- $U$ – characteristic velocity scale
+- $L$ – characteristic length scale
+- $u, w$ – dimensionless fluid velocity components
+- $c = (u_c, w_c)$ – dimensionless ALE coordinate velocity
+- $p$ – dimensionless fluid pressure
+- $P$ – dimensionless stress tensor
+- $Re = UL/\nu$ – Reynolds number
+- $St = gL^2/(\nu U)$ – Stokes number
+- $Ca = \rho\nu U/\sigma_{1,e}$ – Capillary number
+- $E_g, B_g, E_s$ – dimensionless interface parameters
+- $C_g, C_s$ – dimensionless surface tension coefficients
+- $F_g, F_s$ – dimensionless mass exchange coefficients
+- $D_g, D_s$ – dimensionless equilibrium surface densities
+- $T_g, T_s$ – dimensionless relaxation times
