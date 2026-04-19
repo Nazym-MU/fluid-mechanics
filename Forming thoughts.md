@@ -1,0 +1,18 @@
+- DBC is not a constraint in the System Jacobian, but it's directly incorporated into momentum equations.
+	-  Dynamic boundary condition defines a balance of stresses on the surface: stress exerted by the fluid on the interface must be balanced by external forces, the gas pressure and surface tension.
+	- When the bulk momentum equations are converted to their "weak form" (the residuals Mr and Mz), the derivation uses the divergence theorem, which produces a **boundary integral** term: $\int_{\partial \Omega}\phi_i e_r \cdot P \cdot n$ – [[Boundary conditions at the axis of symmetry]]
+	- The terms involving surface tension and gas pressure in the radial and vertical momentum residual are the DBC
+- Gradient vs. divergence:
+	- $\nabla_s f$ – surface gradient. The result is a **vector** that points in the direction of the steepest increase of that scalar along the surface.
+	- $\nabla_s \cdot v$ – surface divergence. The result is a **scalar** representing the "outflow" or change in that vector field across the surface.
+- Mechanics of $n^1\cdot P'\cdot (I - n^1n^1)$ – projection operator
+	- $n^1\cdot P'$: vector representing the total force exerted by the fluid at the surface (a row vector).
+	- $(I - n^1n^1)$: projection tensor. Multiplying a vector by this tensor, we remove the normal component that points in the direction $n^1$. 
+	- The result of the dot product is a vector
+- Eq 2.21: We assume 0 gradient, and the equation turns out $v^{s_2'} = \frac{1}{2}(u + u^s)$ – the surface phase moves at the **average velocity** of the fluid and the solid wall.
+- Main boundary conditions:
+	- **Free Surface:** KBC (geometry) + DBC (stress/surface tension).
+	- **Solid Walls:** IC (impermeability) + GNSC (slip/no-slip).
+	- **Contact Line:** Young's Equation (only if solving for variable surface tension/angle).
+	- Not sure if I have the axis of symmetry in this model.
+- Basically, KBC on the free surface = IC on the solid surface.

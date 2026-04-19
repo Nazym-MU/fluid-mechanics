@@ -1,0 +1,1 @@
+Take the derivative of $\mathcal M_i^r$ with respect to 
